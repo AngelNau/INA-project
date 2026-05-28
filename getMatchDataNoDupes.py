@@ -5,7 +5,7 @@ import json
 import time
 import requests
 
-API_KEY = "RGAPI-08276410-c319-488d-a282-87d48751727c"
+API_KEY = "RGAPI-0e01cf66-1ffe-4796-8770-351eff2902f9"
 if not API_KEY:
     raise ValueError("Set RIOT_API_KEY environment variable.")
 
@@ -107,12 +107,8 @@ def main(input_csv, output_json, match_ids_file):
         print(f"Loading cached match IDs from {match_ids_file} ...")
         with open(match_ids_file, "r", encoding="utf-8") as f:
             player_match_ids = json.load(f)
-        unique_match_ids = set()
-        for ids in player_match_ids.values():
-            unique_match_ids.update(ids)
     else:
         player_match_ids = {}
-        unique_match_ids = set()
 
         for i, row in enumerate(players):
             puuid = row.get("puuid", "").strip()
@@ -123,11 +119,23 @@ def main(input_csv, output_json, match_ids_file):
             ids = get_match_ids(puuid)
             time.sleep(1.2)
             player_match_ids[puuid] = ids
-            unique_match_ids.update(ids)
 
         with open(match_ids_file, "w", encoding="utf-8") as f:
             json.dump(player_match_ids, f, indent=2)
         print(f"Saved match IDs to {match_ids_file}.")
+
+    # Build a stable, de-duplicated match list in player+match order
+    unique_match_ids = []
+    seen_match_ids = set()
+    for row in players:
+        puuid = row.get("puuid", "").strip()
+        if not puuid:
+            continue
+        for mid in player_match_ids.get(puuid, []):
+            if mid in seen_match_ids:
+                continue
+            seen_match_ids.add(mid)
+            unique_match_ids.append(mid)
 
     print(f"Found {len(unique_match_ids)} unique matches across all players.")
 
@@ -139,30 +147,53 @@ def main(input_csv, output_json, match_ids_file):
 
     # Step 2: load already extracted records (if any)
     all_matches = []
-    processed_pairs = set()   # (match_id, puuid)
+    processed_matches = set()   # match_id
+    last_match_id = None
     if os.path.exists(output_json):
         print(f"Loading existing extracted matches from {output_json} ...")
         with open(output_json, "r", encoding="utf-8") as f:
             all_matches = json.load(f)
+        deduped_matches = []
         for rec in all_matches:
-            processed_pairs.add((rec["match_id"], rec["puuid"]))
-        print(f"  Loaded {len(all_matches)} records, {len(processed_pairs)} unique (match, puuid) pairs.")
+            key = rec.get("match_id")
+            if not key or key in processed_matches:
+                continue
+            processed_matches.add(key)
+            deduped_matches.append(rec)
+        all_matches = deduped_matches
+        if all_matches:
+            last_match_id = all_matches[-1].get("match_id")
+        print(
+            f"  Loaded {len(all_matches)} records, {len(processed_matches)} unique match_ids."
+        )
+
+    start_index = 0
+    if processed_matches:
+        for i, mid in enumerate(unique_match_ids):
+            if mid not in processed_matches:
+                start_index = i
+                break
+        else:
+            start_index = len(unique_match_ids)
+        print(
+            "Resuming from match index "
+            f"{start_index + 1}/{len(unique_match_ids)} "
+            f"({len(processed_matches)} already saved)."
+        )
 
     # Step 3: process missing match records
     total_matches = len(unique_match_ids)
     new_records_count = 0
 
-    for idx, match_id in enumerate(unique_match_ids, 1):
+    for idx, match_id in enumerate(unique_match_ids[start_index:], start_index + 1):
+        if match_id in processed_matches:
+            continue
         # Which players need this match?
         puuids_for_match = match_to_puuids.get(match_id, [])
         if not puuids_for_match:
             continue
 
-        missing_puuids = [p for p in puuids_for_match if (match_id, p) not in processed_pairs]
-        if not missing_puuids:
-            continue   # all already extracted
-
-        print(f"  Fetching match {idx}/{total_matches}: {match_id} (need {len(missing_puuids)} participant(s))")
+        print(f"  Fetching match {idx}/{total_matches}: {match_id}")
         match_data = get_match_details(match_id)
         time.sleep(1.2)
 
@@ -170,13 +201,17 @@ def main(input_csv, output_json, match_ids_file):
             print(f"    Failed to fetch match {match_id}, skipping.")
             continue
 
-        # Extract for each missing puuid
-        for puuid in missing_puuids:
+        # Extract one record per match_id
+        entry = None
+        for puuid in puuids_for_match:
             entry = extract_participant(match_data, puuid)
             if entry:
-                all_matches.append(entry)
-                processed_pairs.add((match_id, puuid))
-                new_records_count += 1
+                break
+
+        if entry:
+            all_matches.append(entry)
+            processed_matches.add(match_id)
+            new_records_count += 1
 
         # Save incrementally
         if new_records_count % SAVE_EVERY == 0:

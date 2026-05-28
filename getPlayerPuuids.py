@@ -5,7 +5,7 @@ import time
 import requests
 
 # Load API Key from environment variable
-API_KEY = "RGAPI-c3da2310-4e71-4e02-822d-89f607fc6b49"
+API_KEY = "RGAPI-0e01cf66-1ffe-4796-8770-351eff2902f9"
 # API_KEY = "RGAPI-39a18657-1a81-4b13-96ad-7563e778d68a"
 
 if not API_KEY:

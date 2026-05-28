@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 import csv
 import time
 
-def scrape_leaderboards(output_csv='bronze_leaderboards.csv', max_retries=3, delay=1):
+def scrape_leaderboards(output_csv='gold_leaderboards.csv', max_retries=3, delay=1):
     """
     Scrapes all Diamond-tier summoner names and tags from op.gg for EUW ladder.
 
@@ -13,7 +13,7 @@ def scrape_leaderboards(output_csv='bronze_leaderboards.csv', max_retries=3, del
     """
 
     # base URL: includes region=euw, type=ladder, tier=diamond, page=1
-    base_url = "https://www.op.gg/leaderboards/tier?region=euw&type=ladder&tier=bronze&page="
+    base_url = "https://www.op.gg/leaderboards/tier?region=euw&type=ladder&tier=gold&page="
 
     page_number = 1
     all_entries = []  # will hold (name, tag) tuples
