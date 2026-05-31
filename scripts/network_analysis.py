@@ -1,3 +1,5 @@
+print("--- SCRIPT EXECUTION STARTED ---")
+
 """
 Team Composition Networks Predict Success: A Cross-Tier Analysis of League of Legends
 Main analysis script implementing the full research pipeline.
@@ -25,6 +27,9 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
 from sklearn.metrics import classification_report, roc_auc_score, confusion_matrix
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.neural_network import MLPClassifier
+from sklearn.preprocessing import StandardScaler
 
 # Try to import XGBoost (if installed)
 try:
@@ -595,6 +600,11 @@ for tier in ['Bronze', 'Gold', 'Diamond']:
     # Split data
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42, stratify=y)
     
+    # Scale data for KNN and MLP, which are sensitive to feature scales
+    scaler = StandardScaler()
+    X_train_scaled = scaler.fit_transform(X_train)
+    X_test_scaled = scaler.transform(X_test)
+    
     # Model 1: Logistic Regression (increased iterations for interaction features)
     lr = LogisticRegression(max_iter=2000, random_state=42, solver='lbfgs')
     lr.fit(X_train, y_train)
@@ -634,6 +644,24 @@ for tier in ['Bronze', 'Gold', 'Diamond']:
         gb_auc = roc_auc_score(y_test, gb_proba)
         gb_acc = (gb_pred == y_test).mean()
         print(f"  Gradient Boosting: Accuracy = {gb_acc:.3f}, AUC = {gb_auc:.3f}")
+
+    # Model 4: K-Nearest Neighbors (KNN)
+    knn = KNeighborsClassifier(n_neighbors=10)
+    knn.fit(X_train_scaled, y_train)
+    knn_pred = knn.predict(X_test_scaled)
+    knn_proba = knn.predict_proba(X_test_scaled)[:, 1]
+    knn_auc = roc_auc_score(y_test, knn_proba)
+    knn_acc = (knn_pred == y_test).mean()
+    print(f"  KNN (k=10): Accuracy = {knn_acc:.3f}, AUC = {knn_auc:.3f}")
+
+    # Model 5: Multi-Layer Perceptron (MLP)
+    mlp = MLPClassifier(hidden_layer_sizes=(64, 32), max_iter=500, random_state=42, early_stopping=True, n_iter_no_change=15)
+    mlp.fit(X_train_scaled, y_train)
+    mlp_pred = mlp.predict(X_test_scaled)
+    mlp_proba = mlp.predict_proba(X_test_scaled)[:, 1]
+    mlp_auc = roc_auc_score(y_test, mlp_proba)
+    mlp_acc = (mlp_pred == y_test).mean()
+    print(f"  MLP Classifier: Accuracy = {mlp_acc:.3f}, AUC = {mlp_auc:.3f}")
     
     # Feature importance from best model (usually RF or GB)
     importances = pd.DataFrame({
@@ -657,6 +685,10 @@ for tier in ['Bronze', 'Gold', 'Diamond']:
         'rf_auc': rf_auc,
         'gb_accuracy': gb_acc,
         'gb_auc': gb_auc,
+        'knn_accuracy': knn_acc,
+        'knn_auc': knn_auc,
+        'mlp_accuracy': mlp_acc,
+        'mlp_auc': mlp_auc,
         'n_matches': len(tier_df),
         'n_features': len(valid_features)
     }
@@ -669,6 +701,20 @@ X_all = X_all[valid_features_all]
 y_all = features_df['winner']
 
 X_train, X_test, y_train, y_test = train_test_split(X_all, y_all, test_size=0.3, random_state=42, stratify=y_all)
+
+# Scale data for KNN and MLP
+scaler_all = StandardScaler()
+X_train_scaled = scaler_all.fit_transform(X_train)
+X_test_scaled = scaler_all.transform(X_test)
+
+# Combined Logistic Regression (baseline)
+lr_all = LogisticRegression(max_iter=2000, random_state=42, solver='lbfgs')
+lr_all.fit(X_train, y_train)
+lr_all_pred = lr_all.predict(X_test)
+lr_all_proba = lr_all.predict_proba(X_test)[:, 1]
+lr_all_auc = roc_auc_score(y_test, lr_all_proba)
+lr_all_acc = (lr_all_pred == y_test).mean()
+print(f"  Logistic Regression (All Tiers): Accuracy = {lr_all_acc:.3f}, AUC = {lr_all_auc:.3f}")
 
 rf_all = RandomForestClassifier(n_estimators=100, random_state=42, max_depth=10)
 rf_all.fit(X_train, y_train)
@@ -697,10 +743,36 @@ else:
     gb_all_acc = (gb_all_pred == y_test).mean()
     print(f"  Gradient Boosting (All Tiers): Accuracy = {gb_all_acc:.3f}, AUC = {gb_all_auc:.3f}")
 
+# Combined KNN
+knn_all = KNeighborsClassifier(n_neighbors=10)
+knn_all.fit(X_train_scaled, y_train)
+knn_all_pred = knn_all.predict(X_test_scaled)
+knn_all_proba = knn_all.predict_proba(X_test_scaled)[:, 1]
+knn_all_auc = roc_auc_score(y_test, knn_all_proba)
+knn_all_acc = (knn_all_pred == y_test).mean()
+print(f"  KNN (k=10, All Tiers): Accuracy = {knn_all_acc:.3f}, AUC = {knn_all_auc:.3f}")
+
+# Combined MLP
+mlp_all = MLPClassifier(hidden_layer_sizes=(64, 32), max_iter=500, random_state=42, early_stopping=True, n_iter_no_change=15)
+mlp_all.fit(X_train_scaled, y_train)
+mlp_all_pred = mlp_all.predict(X_test_scaled)
+mlp_all_proba = mlp_all.predict_proba(X_test_scaled)[:, 1]
+mlp_all_auc = roc_auc_score(y_test, mlp_all_proba)
+mlp_all_acc = (mlp_all_pred == y_test).mean()
+print(f"  MLP Classifier (All Tiers): Accuracy = {mlp_all_acc:.3f}, AUC = {mlp_all_auc:.3f}")
+
 # Global feature importance
+# Use the best ensemble model for interpretation (GB or XGB)
+if XGBOOST_AVAILABLE:
+    interpreter_model = xgb_all
+    print("\nUsing XGBoost for global feature importance.")
+else:
+    interpreter_model = gb_all
+    print("\nUsing Gradient Boosting for global feature importance.")
+
 importances_all = pd.DataFrame({
     'feature': valid_features_all,
-    'importance': rf_all.feature_importances_
+    'importance': interpreter_model.feature_importances_
 }).sort_values('importance', ascending=False)
 
 print(f"  Top 10 important features (global):")
