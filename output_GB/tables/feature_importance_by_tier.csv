@@ -1,0 +1,16 @@
+tier,feature,importance
+Bronze,diff_team_avg_synergy_winrate,0.6034106120706274
+Bronze,diff_team_avg_degree,0.037149831737123204
+Bronze,diff_team_std_degree,0.034537013335394745
+Bronze,diff_team_avg_eigenvector,0.03439421873315534
+Bronze,diff_team_avg_synergy_games,0.03432240612057994
+Gold,diff_team_avg_synergy_winrate,0.6061492358647076
+Gold,diff_team_avg_synergy_games,0.03623307385093219
+Gold,diff_team_avg_degree,0.03521296420050426
+Gold,diff_team_avg_betweenness,0.03429846479201333
+Gold,diff_team_avg_eigenvector,0.033960387497867596
+Diamond,diff_team_avg_synergy_winrate,0.6249203871440601
+Diamond,diff_team_avg_eigenvector,0.03606091998182695
+Diamond,diff_team_avg_synergy_games,0.03368716660446272
+Diamond,diff_team_std_degree,0.033235308995437585
+Diamond,diff_team_avg_betweenness,0.03199153367489123

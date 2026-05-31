@@ -1,0 +1,81 @@
+COMMUNITY STRUCTURE ANALYSIS
+============================================================
+
+
+Bronze Tier Communities:
+----------------------------------------
+
+Community 1 (63 members):
+Morgana_UTILITY, TahmKench_TOP, Ziggs_MIDDLE, Naafiri_MIDDLE, Senna_UTILITY, Talon_JUNGLE, Pantheon_MIDDLE, Caitlyn_BOTTOM, Lux_UTILITY, Volibear_TOP, Malzahar_TOP, Shaco_JUNGLE, Vladimir_MIDDLE, Singed_TOP, Shen_TOP, Trundle_JUNGLE, MasterYi_JUNGLE, Galio_MIDDLE, Teemo_TOP, Smolder_MIDDLE, Taliyah_MIDDLE, Akshan_MIDDLE, Twitch_MIDDLE, Varus_TOP, Brand_JUNGLE, Mordekaiser_MIDDLE, Aatrox_JUNGLE, Swain_BOTTOM, Kennen_TOP, Akali_TOP, Neeko_MIDDLE, Gwen_JUNGLE, Irelia_MIDDLE, Jayce_TOP, Anivia_UTILITY, Corki_BOTTOM, Ziggs_BOTTOM, Malphite_MIDDLE, XinZhao_TOP, Zoe_MIDDLE, Sion_MIDDLE, Varus_MIDDLE, Chogath_JUNGLE, Ryze_TOP, Smolder_TOP, Mel_BOTTOM, Briar_TOP, Talon_MIDDLE, Swain_TOP, Morgana_JUNGLE, Chogath_MIDDLE, Sylas_TOP, MissFortune_MIDDLE, Zac_TOP, FiddleSticks_UTILITY, DrMundo_MIDDLE, Garen_JUNGLE, Ashe_MIDDLE, Gragas_MIDDLE, Zyra_MIDDLE, Briar_MIDDLE, Gnar_BOTTOM, Morgana_BOTTOM
+
+Community 0 (54 members):
+MissFortune_BOTTOM, Shen_JUNGLE, Briar_JUNGLE, Taric_UTILITY, Mordekaiser_TOP, Morgana_MIDDLE, Veigar_UTILITY, Malzahar_MIDDLE, Nocturne_JUNGLE, Orianna_MIDDLE, Qiyana_JUNGLE, Ryze_MIDDLE, DrMundo_JUNGLE, Yone_TOP, Malphite_TOP, Elise_JUNGLE, Amumu_JUNGLE, Swain_MIDDLE, Cassiopeia_TOP, Leona_UTILITY, Ekko_MIDDLE, Sona_UTILITY, Irelia_TOP, Nilah_BOTTOM, Aurora_MIDDLE, Malphite_UTILITY, Pantheon_TOP, Yasuo_BOTTOM, Olaf_TOP, Senna_BOTTOM, Alistar_UTILITY, JarvanIV_UTILITY, Jayce_MIDDLE, Qiyana_MIDDLE, Hwei_BOTTOM, MonkeyKing_TOP, Poppy_JUNGLE, Maokai_TOP, Vi_TOP, Garen_MIDDLE, Karma_MIDDLE, Amumu_UTILITY, Yorick_JUNGLE, Galio_TOP, Elise_UTILITY, Twitch_UTILITY, AurelionSol_TOP, Teemo_MIDDLE, Lissandra_UTILITY, Sett_UTILITY, Renekton_MIDDLE, Sion_JUNGLE, Caitlyn_TOP, Yone_UTILITY
+
+Community 7 (50 members):
+Sion_TOP, Yasuo_MIDDLE, Diana_JUNGLE, DrMundo_TOP, Janna_UTILITY, Vayne_BOTTOM, KogMaw_BOTTOM, Soraka_UTILITY, Aphelios_BOTTOM, Zac_JUNGLE, Tryndamere_TOP, Vex_MIDDLE, Darius_TOP, Zeri_BOTTOM, Jinx_BOTTOM, Mel_MIDDLE, Blitzcrank_UTILITY, Syndra_MIDDLE, Nunu_JUNGLE, Naafiri_JUNGLE, Azir_MIDDLE, Sylas_JUNGLE, Volibear_JUNGLE, Hecarim_JUNGLE, Lulu_UTILITY, Lux_MIDDLE, Sivir_BOTTOM, Sejuani_JUNGLE, Bard_UTILITY, Cassiopeia_MIDDLE, Yuumi_UTILITY, Ashe_UTILITY, Trundle_TOP, Nasus_TOP, TahmKench_UTILITY, Katarina_BOTTOM, TwistedFate_MIDDLE, Teemo_UTILITY, Braum_UTILITY, LeeSin_JUNGLE, MissFortune_UTILITY, Gragas_JUNGLE, Quinn_MIDDLE, Skarner_JUNGLE, Caitlyn_MIDDLE, Shen_UTILITY, Shaco_TOP, Shyvana_TOP, Kalista_BOTTOM, AurelionSol_JUNGLE
+
+Community 4 (40 members):
+Chogath_TOP, Brand_UTILITY, Ezreal_BOTTOM, Twitch_BOTTOM, Viktor_MIDDLE, Jax_TOP, Vi_JUNGLE, Viego_JUNGLE, Kaisa_BOTTOM, MonkeyKing_JUNGLE, Diana_MIDDLE, Akali_MIDDLE, Brand_TOP, Gangplank_TOP, Hwei_MIDDLE, Pyke_UTILITY, Yorick_TOP, Ornn_TOP, JarvanIV_JUNGLE, Milio_UTILITY, Galio_UTILITY, Veigar_BOTTOM, Nasus_JUNGLE, Pantheon_JUNGLE, Aatrox_TOP, Poppy_UTILITY, KSante_TOP, Zilean_UTILITY, Anivia_MIDDLE, Shaco_UTILITY, Udyr_JUNGLE, Zed_JUNGLE, Ezreal_MIDDLE, Mordekaiser_JUNGLE, Ashe_TOP, Aurora_TOP, RekSai_JUNGLE, Olaf_JUNGLE, Anivia_BOTTOM, Sett_MIDDLE
+
+Community 6 (33 members):
+Kayle_TOP, Nautilus_UTILITY, Samira_BOTTOM, Tristana_BOTTOM, Renata_UTILITY, Yone_MIDDLE, Veigar_MIDDLE, Warwick_TOP, Swain_UTILITY, Zoe_UTILITY, FiddleSticks_JUNGLE, Heimerdinger_TOP, Kennen_MIDDLE, Gwen_TOP, Lillia_JUNGLE, Renekton_TOP, Kayn_JUNGLE, Lux_BOTTOM, Sylas_UTILITY, Maokai_UTILITY, AurelionSol_MIDDLE, Rell_UTILITY, Rengar_JUNGLE, Vayne_TOP, Annie_UTILITY, Kayle_MIDDLE, Nasus_MIDDLE, Nidalee_JUNGLE, Jayce_JUNGLE, Chogath_UTILITY, Tryndamere_JUNGLE, Quinn_BOTTOM, Syndra_BOTTOM
+
+Community 3 (30 members):
+Kassadin_MIDDLE, Zaahen_JUNGLE, Khazix_JUNGLE, Draven_BOTTOM, Ahri_MIDDLE, Katarina_MIDDLE, Ambessa_JUNGLE, Udyr_TOP, Nami_UTILITY, Rumble_TOP, Smolder_BOTTOM, Graves_JUNGLE, Thresh_UTILITY, Illaoi_TOP, Lucian_BOTTOM, Riven_TOP, Zyra_JUNGLE, Evelynn_JUNGLE, Zaahen_TOP, Rammus_JUNGLE, Naafiri_TOP, Poppy_TOP, Quinn_TOP, Nidalee_UTILITY, Belveth_JUNGLE, Tristana_MIDDLE, Vladimir_TOP, Ivern_JUNGLE, Ziggs_UTILITY, Maokai_JUNGLE
+
+Community 2 (27 members):
+Urgot_TOP, Warwick_JUNGLE, Jhin_BOTTOM, Velkoz_UTILITY, Fiora_TOP, Zyra_UTILITY, Gragas_TOP, Xerath_UTILITY, Yasuo_TOP, Malphite_JUNGLE, Zed_MIDDLE, Sylas_MIDDLE, Leblanc_MIDDLE, Brand_BOTTOM, Ambessa_TOP, Teemo_JUNGLE, Gnar_TOP, Riven_MIDDLE, Heimerdinger_MIDDLE, Twitch_JUNGLE, Hwei_UTILITY, Seraphine_BOTTOM, Yorick_MIDDLE, KogMaw_MIDDLE, Sion_UTILITY, Gangplank_MIDDLE, Malzahar_BOTTOM
+
+Community 9 (19 members):
+Fizz_JUNGLE, Seraphine_UTILITY, Sett_TOP, XinZhao_JUNGLE, Xerath_MIDDLE, Shyvana_JUNGLE, Lissandra_MIDDLE, Ashe_BOTTOM, Neeko_UTILITY, Kindred_JUNGLE, Annie_MIDDLE, Karthus_JUNGLE, MasterYi_TOP, Kayn_TOP, Brand_MIDDLE, Camille_TOP, XinZhao_MIDDLE, Darius_JUNGLE, Heimerdinger_UTILITY
+
+Community 8 (16 members):
+Karma_UTILITY, Yunara_BOTTOM, Garen_TOP, Fizz_MIDDLE, Jax_JUNGLE, Ekko_JUNGLE, Xayah_BOTTOM, Rakan_UTILITY, Varus_BOTTOM, Mel_UTILITY, Pantheon_UTILITY, Velkoz_MIDDLE, Kled_TOP, Gwen_MIDDLE, Leblanc_UTILITY, Akshan_BOTTOM
+
+Community 5 (2 members):
+Rengar_BOTTOM, Ivern_UTILITY
+
+Gold Tier Communities:
+----------------------------------------
+
+Community 3 (61 members):
+Ezreal_BOTTOM, Kayn_JUNGLE, Swain_UTILITY, Volibear_TOP, Elise_UTILITY, Neeko_MIDDLE, DrMundo_TOP, Vex_MIDDLE, Sett_TOP, Rumble_TOP, Jhin_BOTTOM, Aatrox_TOP, Neeko_UTILITY, Nilah_BOTTOM, Veigar_MIDDLE, Senna_UTILITY, Akali_MIDDLE, Shyvana_JUNGLE, Katarina_MIDDLE, Ivern_JUNGLE, Shaco_JUNGLE, Bard_UTILITY, Brand_UTILITY, Chogath_MIDDLE, Talon_JUNGLE, Soraka_UTILITY, Rammus_JUNGLE, Fizz_MIDDLE, Sylas_UTILITY, Pyke_UTILITY, Trundle_TOP, Nasus_TOP, Jax_TOP, Swain_BOTTOM, Sivir_BOTTOM, XinZhao_TOP, Lux_MIDDLE, Mordekaiser_JUNGLE, Maokai_UTILITY, Xerath_UTILITY, Aurora_TOP, Riven_MIDDLE, Taric_UTILITY, MonkeyKing_TOP, FiddleSticks_UTILITY, Jayce_TOP, Pantheon_JUNGLE, Hwei_BOTTOM, Shen_JUNGLE, Renata_UTILITY, MissFortune_UTILITY, Quinn_JUNGLE, Malzahar_TOP, Twitch_UTILITY, Cassiopeia_BOTTOM, Vi_UTILITY, Karthus_BOTTOM, Ryze_TOP, AurelionSol_JUNGLE, Chogath_JUNGLE, TahmKench_BOTTOM
+
+Community 4 (61 members):
+Vladimir_TOP, Viego_JUNGLE, Zaahen_TOP, MissFortune_BOTTOM, Pantheon_UTILITY, Alistar_UTILITY, Tristana_BOTTOM, Nautilus_UTILITY, Rell_UTILITY, Blitzcrank_UTILITY, Swain_MIDDLE, Kalista_BOTTOM, Xayah_BOTTOM, Aurora_MIDDLE, Ezreal_MIDDLE, Teemo_TOP, Darius_JUNGLE, Draven_BOTTOM, Malphite_JUNGLE, Kaisa_BOTTOM, Sion_TOP, Yone_TOP, Malzahar_MIDDLE, Evelynn_JUNGLE, Rakan_UTILITY, Zoe_MIDDLE, Belveth_JUNGLE, Amumu_UTILITY, Vladimir_MIDDLE, Ambessa_JUNGLE, Yasuo_BOTTOM, Samira_BOTTOM, RekSai_JUNGLE, Malphite_UTILITY, Zed_JUNGLE, Leona_UTILITY, Akshan_MIDDLE, Warwick_JUNGLE, Morgana_MIDDLE, Udyr_JUNGLE, Shen_TOP, Yorick_JUNGLE, Cassiopeia_MIDDLE, Nidalee_JUNGLE, Ekko_MIDDLE, Camille_TOP, Zac_UTILITY, Poppy_JUNGLE, Jayce_JUNGLE, Fizz_JUNGLE, Kayn_TOP, Zyra_JUNGLE, Swain_TOP, Lux_BOTTOM, Varus_MIDDLE, LeeSin_TOP, Veigar_UTILITY, Rengar_TOP, TahmKench_MIDDLE, Kaisa_TOP, Twitch_MIDDLE
+
+Community 6 (61 members):
+Corki_BOTTOM, Qiyana_JUNGLE, Taliyah_MIDDLE, Gangplank_TOP, Volibear_JUNGLE, Jinx_BOTTOM, Darius_TOP, Jax_JUNGLE, Sylas_MIDDLE, Illaoi_TOP, Thresh_UTILITY, JarvanIV_JUNGLE, Hecarim_JUNGLE, Lulu_UTILITY, LeeSin_JUNGLE, Yunara_BOTTOM, Varus_TOP, Ryze_MIDDLE, Aphelios_BOTTOM, TahmKench_TOP, DrMundo_JUNGLE, Gwen_JUNGLE, Irelia_TOP, Poppy_TOP, Mel_MIDDLE, Ambessa_TOP, KSante_TOP, Renekton_TOP, Twitch_BOTTOM, Milio_UTILITY, Vayne_BOTTOM, Leblanc_MIDDLE, KogMaw_BOTTOM, Zac_JUNGLE, Zaahen_JUNGLE, JarvanIV_UTILITY, MonkeyKing_JUNGLE, Riven_TOP, Velkoz_MIDDLE, Gragas_UTILITY, Khazix_JUNGLE, Viktor_MIDDLE, Syndra_MIDDLE, Zilean_UTILITY, Kennen_TOP, Gwen_TOP, Kassadin_MIDDLE, Ziggs_MIDDLE, Chogath_TOP, Janna_UTILITY, Orianna_MIDDLE, Quinn_TOP, Trundle_JUNGLE, Elise_JUNGLE, Tryndamere_JUNGLE, Aatrox_JUNGLE, Udyr_TOP, Azir_MIDDLE, Shaco_TOP, Tryndamere_MIDDLE, Zac_TOP
+
+Community 1 (51 members):
+Lissandra_MIDDLE, Lux_UTILITY, Caitlyn_BOTTOM, Zyra_UTILITY, Morgana_UTILITY, Briar_JUNGLE, Vi_JUNGLE, Olaf_TOP, Ahri_MIDDLE, Urgot_TOP, Quinn_MIDDLE, Graves_JUNGLE, Kayle_TOP, Varus_BOTTOM, Gnar_TOP, Chogath_UTILITY, Pantheon_TOP, Nasus_JUNGLE, Kindred_JUNGLE, Xerath_MIDDLE, FiddleSticks_JUNGLE, Shen_UTILITY, Yorick_TOP, Jayce_MIDDLE, AurelionSol_BOTTOM, Karma_TOP, Smolder_TOP, Malphite_MIDDLE, Karma_UTILITY, Naafiri_TOP, TwistedFate_TOP, Anivia_TOP, Maokai_JUNGLE, Tristana_MIDDLE, Warwick_TOP, Kled_TOP, Anivia_UTILITY, Sion_JUNGLE, Leblanc_UTILITY, Twitch_JUNGLE, Gangplank_MIDDLE, Sejuani_TOP, Mel_BOTTOM, Morgana_JUNGLE, Nasus_MIDDLE, KogMaw_MIDDLE, Riven_JUNGLE, Skarner_JUNGLE, Galio_UTILITY, Xerath_BOTTOM, Zilean_TOP
+
+Community 5 (42 members):
+Ashe_UTILITY, Diana_JUNGLE, Mordekaiser_TOP, Zed_MIDDLE, Yasuo_MIDDLE, Yone_MIDDLE, Nami_UTILITY, Malphite_TOP, Fiora_TOP, Irelia_MIDDLE, Kennen_MIDDLE, Lucian_BOTTOM, Sylas_TOP, Sylas_JUNGLE, Naafiri_JUNGLE, Ekko_JUNGLE, Brand_TOP, Smolder_MIDDLE, Poppy_UTILITY, MasterYi_TOP, Vayne_TOP, Gragas_MIDDLE, Sejuani_JUNGLE, Karthus_JUNGLE, Ziggs_BOTTOM, Kayle_MIDDLE, Brand_JUNGLE, FiddleSticks_TOP, Velkoz_BOTTOM, Veigar_BOTTOM, Cassiopeia_TOP, Vladimir_BOTTOM, Zoe_UTILITY, Taliyah_JUNGLE, Teemo_JUNGLE, Heimerdinger_TOP, Brand_BOTTOM, Kaisa_MIDDLE, Ziggs_UTILITY, FiddleSticks_MIDDLE, Syndra_BOTTOM, Maokai_TOP
+
+Community 0 (27 members):
+Smolder_BOTTOM, Diana_MIDDLE, Nocturne_JUNGLE, Senna_BOTTOM, TahmKench_UTILITY, Singed_TOP, Mel_UTILITY, Zeri_BOTTOM, Amumu_JUNGLE, Talon_MIDDLE, Tryndamere_TOP, Sona_UTILITY, Naafiri_MIDDLE, Gragas_TOP, Teemo_UTILITY, Yuumi_UTILITY, Sion_MIDDLE, Hwei_MIDDLE, Yasuo_TOP, Heimerdinger_MIDDLE, Nunu_JUNGLE, Shyvana_TOP, Akali_TOP, Teemo_MIDDLE, Seraphine_BOTTOM, Olaf_JUNGLE, Mordekaiser_MIDDLE
+
+Community 2 (26 members):
+Galio_MIDDLE, Garen_TOP, Rengar_JUNGLE, Ornn_TOP, Qiyana_MIDDLE, Seraphine_UTILITY, MasterYi_JUNGLE, Ashe_BOTTOM, XinZhao_JUNGLE, Lillia_JUNGLE, Velkoz_UTILITY, Braum_UTILITY, Brand_MIDDLE, TwistedFate_MIDDLE, Hwei_UTILITY, Shaco_UTILITY, Anivia_MIDDLE, Annie_MIDDLE, Briar_TOP, XinZhao_MIDDLE, Katarina_BOTTOM, AurelionSol_MIDDLE, Pantheon_MIDDLE, Gragas_JUNGLE, Galio_TOP, Garen_MIDDLE
+
+Diamond Tier Communities:
+----------------------------------------
+
+Community 5 (88 members):
+Jhin_BOTTOM, Janna_UTILITY, Bard_UTILITY, Shen_TOP, Velkoz_BOTTOM, Katarina_MIDDLE, Velkoz_UTILITY, Sejuani_JUNGLE, Sylas_MIDDLE, Vayne_TOP, Caitlyn_BOTTOM, Rengar_JUNGLE, Vladimir_MIDDLE, Illaoi_TOP, Ambessa_TOP, Leblanc_MIDDLE, TahmKench_UTILITY, Anivia_MIDDLE, LeeSin_JUNGLE, FiddleSticks_UTILITY, Mel_UTILITY, Karma_UTILITY, Viego_JUNGLE, Ashe_UTILITY, Talon_JUNGLE, Chogath_TOP, Senna_BOTTOM, Kennen_MIDDLE, Vi_JUNGLE, Neeko_UTILITY, KSante_TOP, Elise_UTILITY, Kayn_JUNGLE, Urgot_TOP, Ezreal_BOTTOM, Zoe_MIDDLE, Kassadin_MIDDLE, Sivir_BOTTOM, Irelia_TOP, Riven_JUNGLE, Chogath_JUNGLE, Varus_TOP, Kled_TOP, Anivia_UTILITY, Brand_UTILITY, Fizz_MIDDLE, Zac_TOP, Sejuani_TOP, Volibear_TOP, Yorick_TOP, Galio_TOP, Nunu_JUNGLE, Annie_MIDDLE, Annie_UTILITY, Lissandra_MIDDLE, Sett_TOP, Shaco_JUNGLE, Lux_UTILITY, Shen_UTILITY, LeeSin_TOP, Quinn_MIDDLE, Qiyana_TOP, Cassiopeia_MIDDLE, Gwen_JUNGLE, Xerath_UTILITY, Swain_UTILITY, Leblanc_UTILITY, Tryndamere_MIDDLE, TwistedFate_TOP, Ahri_TOP, Gragas_MIDDLE, Chogath_MIDDLE, Morgana_UTILITY, Gangplank_MIDDLE, Ornn_JUNGLE, TahmKench_TOP, Shaco_UTILITY, Brand_TOP, XinZhao_TOP, RekSai_TOP, Teemo_JUNGLE, Ambessa_MIDDLE, Zyra_UTILITY, Maokai_JUNGLE, MasterYi_TOP, Garen_MIDDLE, Hwei_UTILITY, Akshan_TOP
+
+Community 0 (86 members):
+Elise_JUNGLE, Vladimir_TOP, Pyke_UTILITY, RekSai_JUNGLE, Aphelios_BOTTOM, Nasus_TOP, Smolder_MIDDLE, Sylas_JUNGLE, Thresh_UTILITY, Tryndamere_TOP, Nidalee_JUNGLE, Karma_TOP, Naafiri_JUNGLE, Samira_BOTTOM, Skarner_UTILITY, Diana_MIDDLE, Nautilus_UTILITY, Kaisa_BOTTOM, Yone_TOP, Lillia_JUNGLE, TwistedFate_MIDDLE, Zaahen_TOP, Lux_MIDDLE, Naafiri_MIDDLE, Rell_UTILITY, Sion_TOP, Tristana_BOTTOM, Maokai_TOP, Akali_TOP, Mel_BOTTOM, Qiyana_MIDDLE, Zed_MIDDLE, AurelionSol_MIDDLE, Camille_TOP, Yone_MIDDLE, Taliyah_JUNGLE, Tristana_MIDDLE, Camille_UTILITY, Poppy_TOP, Riven_TOP, Diana_JUNGLE, Yasuo_MIDDLE, Talon_MIDDLE, Ekko_JUNGLE, Ziggs_BOTTOM, Kayle_TOP, AurelionSol_BOTTOM, FiddleSticks_JUNGLE, Zac_JUNGLE, Qiyana_JUNGLE, Varus_BOTTOM, Ambessa_JUNGLE, Warwick_TOP, Malphite_JUNGLE, Brand_JUNGLE, Akshan_MIDDLE, Gwen_TOP, Karthus_JUNGLE, Blitzcrank_UTILITY, Draven_BOTTOM, Amumu_UTILITY, Maokai_UTILITY, Zed_TOP, Olaf_TOP, Poppy_UTILITY, Fizz_JUNGLE, Aurora_TOP, Veigar_MIDDLE, Zyra_JUNGLE, Xerath_BOTTOM, Kennen_TOP, Pantheon_MIDDLE, Malzahar_TOP, Morgana_JUNGLE, Cassiopeia_TOP, Gwen_MIDDLE, Gragas_JUNGLE, Singed_MIDDLE, Taliyah_BOTTOM, Naafiri_TOP, Seraphine_MIDDLE, Heimerdinger_BOTTOM, Nidalee_UTILITY, Zac_MIDDLE, Nunu_MIDDLE, TahmKench_MIDDLE
+
+Community 3 (70 members):
+Senna_UTILITY, Smolder_BOTTOM, Ekko_MIDDLE, Galio_MIDDLE, Vladimir_BOTTOM, Malphite_TOP, JarvanIV_JUNGLE, Pantheon_TOP, Khazix_JUNGLE, Gnar_TOP, MonkeyKing_TOP, Fiora_TOP, Rammus_JUNGLE, Sion_MIDDLE, Galio_UTILITY, Jayce_MIDDLE, Lucian_BOTTOM, Nami_UTILITY, DrMundo_JUNGLE, Rumble_TOP, Shyvana_JUNGLE, Jax_TOP, Corki_BOTTOM, Teemo_TOP, Zoe_UTILITY, Lux_BOTTOM, Jayce_JUNGLE, Viktor_MIDDLE, Karthus_BOTTOM, Aurora_MIDDLE, Karthus_MIDDLE, Sona_UTILITY, Renekton_MIDDLE, Irelia_MIDDLE, Morgana_MIDDLE, Hwei_BOTTOM, Ryze_TOP, XinZhao_MIDDLE, Cassiopeia_BOTTOM, Belveth_JUNGLE, Nasus_JUNGLE, Trundle_TOP, Seraphine_BOTTOM, Swain_BOTTOM, Pantheon_UTILITY, Rumble_JUNGLE, Briar_JUNGLE, Veigar_BOTTOM, Jax_JUNGLE, Mordekaiser_JUNGLE, Smolder_TOP, Brand_BOTTOM, Syndra_BOTTOM, Poppy_JUNGLE, Riven_MIDDLE, TahmKench_BOTTOM, Swain_TOP, Kayle_MIDDLE, Darius_JUNGLE, Graves_TOP, Ekko_BOTTOM, Annie_TOP, Quinn_JUNGLE, Neeko_MIDDLE, FiddleSticks_TOP, Viktor_BOTTOM, Sion_BOTTOM, Zyra_BOTTOM, Varus_MIDDLE, Twitch_JUNGLE
+
+Community 4 (44 members):
+Hwei_MIDDLE, Yasuo_TOP, Kindred_JUNGLE, XinZhao_JUNGLE, Yunara_BOTTOM, Milio_UTILITY, Malzahar_MIDDLE, Jinx_BOTTOM, MasterYi_JUNGLE, Evelynn_JUNGLE, Mel_MIDDLE, Udyr_JUNGLE, Vayne_BOTTOM, Syndra_MIDDLE, Taric_UTILITY, Akali_MIDDLE, Twitch_BOTTOM, Skarner_JUNGLE, Zilean_UTILITY, Aatrox_TOP, Warwick_JUNGLE, Malphite_MIDDLE, Soraka_UTILITY, Lulu_UTILITY, Taliyah_MIDDLE, Xerath_MIDDLE, Jayce_TOP, Yuumi_UTILITY, Ornn_TOP, Hecarim_JUNGLE, Gangplank_TOP, Akshan_BOTTOM, KogMaw_BOTTOM, Zaahen_JUNGLE, Mordekaiser_TOP, Pantheon_JUNGLE, Zeri_BOTTOM, Amumu_JUNGLE, DrMundo_TOP, Volibear_JUNGLE, Quinn_TOP, Vayne_MIDDLE, Anivia_TOP, Shen_JUNGLE
+
+Community 2 (24 members):
+Ashe_BOTTOM, Darius_TOP, Renekton_TOP, Shyvana_TOP, Swain_MIDDLE, Elise_TOP, Sylas_TOP, Nasus_MIDDLE, Seraphine_UTILITY, Ryze_MIDDLE, Velkoz_MIDDLE, KogMaw_MIDDLE, Ziggs_MIDDLE, Graves_JUNGLE, Azir_MIDDLE, Udyr_TOP, Heimerdinger_TOP, Braum_UTILITY, Ivern_JUNGLE, Vex_MIDDLE, Brand_MIDDLE, Trundle_JUNGLE, Zilean_MIDDLE, Sylas_UTILITY
+
+Community 1 (23 members):
+Ezreal_MIDDLE, MissFortune_BOTTOM, Kalista_BOTTOM, Rakan_UTILITY, Ahri_MIDDLE, MonkeyKing_JUNGLE, Garen_TOP, Orianna_MIDDLE, Xayah_BOTTOM, Singed_TOP, Nocturne_JUNGLE, Aatrox_JUNGLE, Leona_UTILITY, Yasuo_BOTTOM, Gragas_TOP, Katarina_BOTTOM, Alistar_UTILITY, Zed_JUNGLE, Renata_UTILITY, Zilean_TOP, Nilah_BOTTOM, Kayn_TOP, Olaf_JUNGLE
