@@ -1,0 +1,16 @@
+tier,feature,importance
+Bronze,diff_team_avg_synergy_winrate,0.37277213630890865
+Bronze,diff_synergy_x_centrality,0.10743325029413292
+Bronze,diff_synergy_x_clustering,0.07450888295999619
+Bronze,diff_team_avg_degree,0.04592253972107122
+Bronze,diff_meta_conformity,0.03143372971573808
+Gold,diff_team_avg_synergy_winrate,0.397755007487964
+Gold,diff_synergy_x_centrality,0.09796004876268932
+Gold,diff_synergy_x_clustering,0.06732681599479833
+Gold,diff_team_avg_degree,0.040180579815719264
+Gold,diff_team_synergy_variance,0.03159167614822513
+Diamond,diff_team_avg_synergy_winrate,0.38369716860937864
+Diamond,diff_synergy_x_centrality,0.10103355226696852
+Diamond,diff_synergy_x_clustering,0.07562527125759283
+Diamond,diff_team_avg_degree,0.04609856998262562
+Diamond,diff_team_avg_eigenvector,0.031183395042264337
